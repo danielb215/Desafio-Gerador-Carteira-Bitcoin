@@ -19,13 +19,13 @@ Validação do Endereço (Prova de Funcionamento)
 
 Durante o desenvolvimento, foi encontrado e resolvido um problema de incompatibilidade de versão da biblioteca, que forçava a geração de endereços da Rede de Teste (Testnet).
 
-O endereço gerado pelo código foi testado e validado:**
+O endereço gerado pelo código foi testado e validado:
 
-  Endereço Gerado:** `mn5kYcPpfdUd3CJqjYaMx3rom4p86JQBsi`
-  Hash da Transação de Teste (TX ID):** `1c5027ce68e33a1820323bf153a249b8a52b1d3ed912e74c939ec601f3882df4`
+  Endereço Gerado: `mn5kYcPpfdUd3CJqjYaMx3rom4p86JQBsi`
+  Hash da Transação de Teste (TX ID):`1c5027ce68e33a1820323bf153a249b8a52b1d3ed912e74c939ec601f3882df4`
   Status:** Saldo de 0.00189878 tBTC recebido com sucesso.
 
-Link da Transação de Comprovação:**
+Link da Transação de Comprovação:
 [Ver Transação no Blockstream Testnet Explorer](https://blockstream.info/testnet/tx/1c5027ce68e33a1820323bf153a249b8a52b1d3ed912e74c939ec601f3882df4)
 
 ---
