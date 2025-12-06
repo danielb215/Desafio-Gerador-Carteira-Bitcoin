@@ -5,9 +5,9 @@ Este projeto é a implementação prática de um gerador de carteira Hierárquic
 Funcionalidades
 
 O script gera os três componentes essenciais de uma carteira Bitcoin:
-  Seed (Mnemonic):** Sequência de 12 palavras para recuperação.
-  Chave Privada:** Usada para gastar os fundos (formato WIF).
-  Endereço Público:** Usado para receber os fundos (formato Testnet P2PKH).
+  Seed (Mnemonic): Sequência de 12 palavras para recuperação.
+  Chave Privada:   Usada para gastar os fundos (formato WIF).
+  Endereço Público: Usado para receber os fundos (formato Testnet P2PKH).
 
 Tecnologias Utilizadas
 
@@ -23,7 +23,7 @@ O endereço gerado pelo código foi testado e validado:
 
   Endereço Gerado: `mn5kYcPpfdUd3CJqjYaMx3rom4p86JQBsi`
   Hash da Transação de Teste (TX ID):`1c5027ce68e33a1820323bf153a249b8a52b1d3ed912e74c939ec601f3882df4`
-  Status:** Saldo de 0.00189878 tBTC recebido com sucesso.
+  Status: Saldo de 0.00189878 tBTC recebido com sucesso.
 
 Link da Transação de Comprovação:
 [Ver Transação no Blockstream Testnet Explorer](https://blockstream.info/testnet/tx/1c5027ce68e33a1820323bf153a249b8a52b1d3ed912e74c939ec601f3882df4)
